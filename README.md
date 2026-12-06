@@ -1,5 +1,7 @@
 # DPoP OAuth 2.0 Portfolio
 
+[![Build](https://github.com/cvam29/DPoP/actions/workflows/build.yml/badge.svg)](https://github.com/cvam29/DPoP/actions/workflows/build.yml) ![.NET 10](https://img.shields.io/badge/.NET-10-512BD4) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
 Self-contained portfolio project demonstrating OAuth 2.0 Demonstrating Proof of Possession (DPoP) with a .NET 10 Azure Functions backend, .NET Aspire orchestration, and a Next.js frontend.
 
 ## Repo Layout
